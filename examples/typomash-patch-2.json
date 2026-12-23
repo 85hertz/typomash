@@ -1,0 +1,347 @@
+{
+ "v": 1,
+ "display": 2,
+ "pan": {
+  "x": 245.66248880931062,
+  "y": 397.26589077887195
+ },
+ "zoom": 0.9140555058191585,
+ "text": "TypoMash",
+ "preview": {
+  "size": 129,
+  "points": true,
+  "grid": false,
+  "invert": false,
+  "res": 4
+ },
+ "nodes": [
+  {
+   "id": 1,
+   "type": "font",
+   "x": -225,
+   "y": -241,
+   "bypass": false,
+   "params": {
+    "family": {
+     "v": "ancizar-sans",
+     "mod": null
+    },
+    "weight": {
+     "v": 800,
+     "mod": null
+    },
+    "italic": {
+     "v": false,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 2,
+   "type": "threshold",
+   "x": 1837,
+   "y": -116,
+   "bypass": false,
+   "params": {
+    "thr": {
+     "v": 0.62,
+     "mod": null
+    },
+    "smooth": {
+     "v": 0,
+     "mod": null
+    },
+    "invert": {
+     "v": false,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 6,
+   "type": "grow",
+   "x": -20,
+   "y": 197,
+   "bypass": false,
+   "params": {
+    "amount": {
+     "v": -17,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 8,
+   "type": "blur",
+   "x": 207,
+   "y": 211,
+   "bypass": false,
+   "params": {
+    "rx": {
+     "v": 21,
+     "mod": null,
+     "link": true
+    },
+    "ry": {
+     "v": 21,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 9,
+   "type": "dither",
+   "x": 650,
+   "y": 212,
+   "bypass": false,
+   "params": {
+    "mode": {
+     "v": "linien",
+     "mod": null
+    },
+    "size": {
+     "v": 36,
+     "mod": null
+    },
+    "angle": {
+     "v": 0,
+     "mod": null
+    },
+    "gamma": {
+     "v": 0.94,
+     "mod": null
+    },
+    "seed": {
+     "v": 1,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 10,
+   "type": "levels",
+   "x": 447,
+   "y": 212,
+   "bypass": false,
+   "params": {
+    "lo": {
+     "v": 0,
+     "mod": null
+    },
+    "hi": {
+     "v": 1,
+     "mod": null
+    },
+    "gamma": {
+     "v": 0.34,
+     "mod": null
+    },
+    "gain": {
+     "v": 0.12,
+     "mod": null
+    },
+    "invert": {
+     "v": false,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 11,
+   "type": "flow",
+   "x": 804,
+   "y": 11,
+   "bypass": false,
+   "params": {
+    "dist": {
+     "v": 840,
+     "mod": null
+    },
+    "amount": {
+     "v": 0.77,
+     "mod": null
+    },
+    "invert": {
+     "v": true,
+     "mod": null
+    },
+    "smooth": {
+     "v": 17,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 15,
+   "type": "blend",
+   "x": 1585,
+   "y": -115,
+   "bypass": false,
+   "params": {
+    "mix": {
+     "v": 0.73,
+     "mod": null
+    },
+    "mode": {
+     "v": "add",
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 17,
+   "type": "attraction",
+   "x": 705,
+   "y": -212,
+   "bypass": false,
+   "params": {
+    "pull": {
+     "v": 93,
+     "mod": null
+    },
+    "falloff": {
+     "v": 2,
+     "mod": null
+    },
+    "range": {
+     "v": 250,
+     "mod": null
+    },
+    "soft": {
+     "v": 80,
+     "mod": null
+    },
+    "steps": {
+     "v": 6,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 18,
+   "type": "levels",
+   "x": 1020,
+   "y": 11,
+   "bypass": false,
+   "params": {
+    "lo": {
+     "v": 0,
+     "mod": null
+    },
+    "hi": {
+     "v": 1,
+     "mod": null
+    },
+    "gamma": {
+     "v": 0.79,
+     "mod": null
+    },
+    "gain": {
+     "v": 1.06,
+     "mod": null
+    },
+    "invert": {
+     "v": false,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 19,
+   "type": "dither",
+   "x": 1227,
+   "y": 10,
+   "bypass": false,
+   "params": {
+    "mode": {
+     "v": "linien",
+     "mod": null
+    },
+    "size": {
+     "v": 49,
+     "mod": null
+    },
+    "angle": {
+     "v": -57.5,
+     "mod": null
+    },
+    "gamma": {
+     "v": 1.08,
+     "mod": null
+    },
+    "seed": {
+     "v": 1,
+     "mod": null
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": 1,
+   "to": 6,
+   "port": 0
+  },
+  {
+   "from": 6,
+   "to": 8,
+   "port": 0
+  },
+  {
+   "from": 10,
+   "to": 9,
+   "port": 0
+  },
+  {
+   "from": 1,
+   "to": 11,
+   "port": 0
+  },
+  {
+   "from": 9,
+   "to": 11,
+   "port": 1
+  },
+  {
+   "from": 8,
+   "to": 10,
+   "port": 0
+  },
+  {
+   "from": 15,
+   "to": 2,
+   "port": 0
+  },
+  {
+   "from": 1,
+   "to": 17,
+   "port": 0
+  },
+  {
+   "from": 17,
+   "to": 15,
+   "port": 0
+  },
+  {
+   "from": 1,
+   "to": 17,
+   "port": 1
+  },
+  {
+   "from": 11,
+   "to": 18,
+   "port": 0
+  },
+  {
+   "from": 18,
+   "to": 19,
+   "port": 0
+  },
+  {
+   "from": 19,
+   "to": 15,
+   "port": 1
+  }
+ ],
+ "assets": {}
+}

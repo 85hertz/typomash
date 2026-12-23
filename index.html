@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TypoMash</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#141312">
+<link rel="stylesheet" href="fonts/font.css">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/opentype.js@1.3.4/dist/opentype.min.js"></script>
+</head>
+<body class="layout-strip">
+<header id="top">
+  <div class="brand">Typo<b>Mash</b></div>
+  <div class="tools">
+    <div class="grp" aria-label="Bearbeiten">
+      <button id="btnUndo" class="icon" title="Rückgängig (Strg+Z)" disabled>↶</button>
+      <button id="btnRedo" class="icon" title="Wiederholen (Strg+Y / Strg+Umschalt+Z)" disabled>↷</button>
+    </div>
+    <div class="grp" aria-label="Datei">
+      <button id="btnNew" class="quiet" title="Neues Raster: leert alles, legt Font (zufällig) → Threshold an">Neu</button>
+      <button id="btnLoad" class="quiet" title="Patch-JSON laden">Öffnen</button>
+      <button id="btnSave" class="quiet" title="Patch als JSON speichern">Speichern</button>
+      <input type="file" id="filePatch" accept=".json,application/json" hidden>
+    </div>
+    <div class="grp">
+      <button id="btnLang" class="lang quiet"></button>
+      <button id="btnHelp" class="quiet icon" title="Hilfe / Kurzanleitung (F1)">?</button>
+    </div>
+    <button id="btnExport" class="primary" title="Ausgabe als OpenType-Font herunterladen">Font exportieren</button>
+  </div>
+</header>
+
+<main>
+  <section id="graph">
+    <div id="world">
+      <svg id="wires" xmlns="http://www.w3.org/2000/svg"><g id="wireLayer" transform="translate(5000,5000)"></g></svg>
+    </div>
+    <button id="btnFit" title="Alle Nodes zeigen (Taste H)">Alle zeigen</button>
+    <div id="hint"><span>Rechtsklick oder Tab: Node hinzufügen</span><span>Ausgang auf Eingang ziehen: verbinden</span><span><kbd>F1</kbd> alle Tastenkürzel</span></div>
+  </section>
+
+  <aside id="side">
+    <div id="previewWrap">
+      <div class="textrow">
+        <label for="text" id="textLabel">Vorschautext</label>
+        <input type="text" id="text" spellcheck="false" autocomplete="off" title="Vorschautext" value="Datamosh Typography">
+      </div>
+      <div id="pvScroll"><canvas id="preview"></canvas><div id="pvSpacer"></div></div>
+      <div id="pvPaused" class="hidden" title="Vorschau pausiert, bis du den Regler loslässt"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9" rx="1" fill="currentColor"/><rect x="7" y="1.5" width="3" height="9" rx="1" fill="currentColor"/></svg><span>Vorschau pausiert</span></div>
+      <div id="pvHatch"></div>
+      <div class="pv-controls">
+        <label>Größe <input type="range" id="pvSize" min="24" max="400" value="140"></label>
+        <label title="Graustufen-Nodes als Schwarz/Weiß (Grenzwert 0.5) zeigen"><input type="checkbox" id="pvPoints"> S/W-Vorschau</label>
+        <label title="Rasterauflösung: fein = schöner, grob = schneller">Auflösung <select id="pvRes"><option value="10">grob</option><option value="6" selected>mittel</option><option value="4">fein</option><option value="3">sehr fein</option></select></label>
+        <label><input type="checkbox" id="pvGrid"> Glyphen-Raster</label>
+        <label><input type="checkbox" id="pvInvert"> Invertiert</label>
+        <span id="pvInfo"></span>
+      </div>
+    </div>
+    <div id="inspector"></div>
+  </aside>
+</main>
+
+<div id="menu" class="menu hidden"></div>
+<div id="help" class="hidden" role="dialog" aria-modal="true">
+  <div class="hpanel"><button class="hclose">✕</button><div class="hbody"></div></div>
+</div>
+<div id="toast" class="hidden"></div>
+<div id="exportProg" class="hidden" role="progressbar" aria-label="Font-Export">
+  <div class="ptitle">Font wird exportiert</div>
+  <div class="bar"><i></i></div>
+  <div class="prow2"><span class="ptext"></span><button>Abbrechen</button></div>
+</div>
+<datalist id="fontlist"></datalist>
+<input type="file" id="fileFont" accept=".ttf,.otf,.woff,font/ttf,font/otf,font/woff" hidden>
+
+<script src="js/i18n.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/geom.js"></script>
+<script src="js/raster.js"></script>
+<script src="js/noise.js"></script>
+<script src="js/node-api.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/nodes/index.js"></script>
+<script src="js/help.js"></script>
+<script src="js/pool.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

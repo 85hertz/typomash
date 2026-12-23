@@ -1,0 +1,415 @@
+{
+ "v": 1,
+ "display": 6,
+ "pan": {
+  "x": -680.4829168791432,
+  "y": 688.1030086690464
+ },
+ "zoom": 0.5512493625701173,
+ "text": "Überraschung",
+ "preview": {
+  "size": 129,
+  "points": true,
+  "grid": true,
+  "invert": false,
+  "res": 6
+ },
+ "nodes": [
+  {
+   "id": 6,
+   "type": "threshold",
+   "x": 3073,
+   "y": -422,
+   "bypass": false,
+   "params": {
+    "thr": {
+     "v": 0.38,
+     "lfo": null,
+     "mod": null
+    },
+    "smooth": {
+     "v": 0,
+     "lfo": null,
+     "mod": {
+      "on": false,
+      "src": 16,
+      "depth": 0.64
+     }
+    },
+    "invert": {
+     "v": false,
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 28,
+   "type": "font",
+   "x": 1307,
+   "y": -430,
+   "bypass": false,
+   "params": {
+    "family": {
+     "v": "lexend-mega",
+     "lfo": null,
+     "mod": null
+    },
+    "weight": {
+     "v": 400,
+     "lfo": null,
+     "mod": null
+    },
+    "italic": {
+     "v": false,
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 46,
+   "type": "blend",
+   "x": 1893,
+   "y": -344,
+   "bypass": false,
+   "params": {
+    "mix": {
+     "v": 1,
+     "lfo": null,
+     "mod": null
+    },
+    "mode": {
+     "v": "subtract",
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 47,
+   "type": "grow",
+   "x": 1615,
+   "y": -766,
+   "bypass": false,
+   "params": {
+    "amount": {
+     "v": 36.5,
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 48,
+   "type": "grow",
+   "x": 1614,
+   "y": -559,
+   "bypass": false,
+   "params": {
+    "amount": {
+     "v": 20,
+     "lfo": null,
+     "mod": {
+      "on": false,
+      "src": 28,
+      "depth": 1
+     }
+    }
+   }
+  },
+  {
+   "id": 49,
+   "type": "blend",
+   "x": 2559,
+   "y": -420,
+   "bypass": false,
+   "params": {
+    "mix": {
+     "v": 0.6,
+     "lfo": null,
+     "mod": null
+    },
+    "mode": {
+     "v": "screen",
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 51,
+   "type": "echo",
+   "x": 2197,
+   "y": -219,
+   "bypass": false,
+   "params": {
+    "count": {
+     "v": 3,
+     "lfo": null,
+     "mod": null
+    },
+    "dx": {
+     "v": 40,
+     "lfo": null,
+     "mod": null
+    },
+    "dy": {
+     "v": 69,
+     "lfo": null,
+     "mod": null
+    },
+    "decay": {
+     "v": 0.73,
+     "lfo": null,
+     "mod": null
+    },
+    "rot": {
+     "v": -1,
+     "lfo": null,
+     "mod": {
+      "on": true,
+      "src": 58,
+      "depth": 0.1
+     }
+    },
+    "mode": {
+     "v": "add",
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 53,
+   "type": "grow",
+   "x": 1703,
+   "y": 138,
+   "bypass": false,
+   "params": {
+    "amount": {
+     "v": -44.5,
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 54,
+   "type": "blur",
+   "x": 1944,
+   "y": 140,
+   "bypass": false,
+   "params": {
+    "rx": {
+     "v": 28.5,
+     "lfo": null,
+     "mod": null
+    },
+    "ry": {
+     "v": 29,
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 55,
+   "type": "blend",
+   "x": 2840,
+   "y": -424,
+   "bypass": false,
+   "params": {
+    "mix": {
+     "v": 0.89,
+     "lfo": null,
+     "mod": null
+    },
+    "mode": {
+     "v": "subtract",
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 56,
+   "type": "levels",
+   "x": 2163,
+   "y": 134,
+   "bypass": false,
+   "params": {
+    "lo": {
+     "v": 0.06,
+     "lfo": null,
+     "mod": null
+    },
+    "hi": {
+     "v": 0.69,
+     "lfo": null,
+     "mod": null
+    },
+    "gamma": {
+     "v": 1.9,
+     "lfo": null,
+     "mod": null
+    },
+    "gain": {
+     "v": 1,
+     "lfo": null,
+     "mod": null
+    },
+    "invert": {
+     "v": false,
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 57,
+   "type": "blend",
+   "x": 2388,
+   "y": 127,
+   "bypass": false,
+   "params": {
+    "mix": {
+     "v": 0.61,
+     "lfo": null,
+     "mod": null
+    },
+    "mode": {
+     "v": "mix",
+     "lfo": null,
+     "mod": null
+    }
+   }
+  },
+  {
+   "id": 58,
+   "type": "noise",
+   "x": 2154,
+   "y": 303,
+   "bypass": false,
+   "params": {
+    "scale": {
+     "v": 4,
+     "lfo": null,
+     "mod": null
+    },
+    "octaves": {
+     "v": 5,
+     "lfo": null,
+     "mod": null
+    },
+    "contrast": {
+     "v": 1.5,
+     "lfo": null,
+     "mod": null
+    },
+    "bright": {
+     "v": 0,
+     "lfo": null,
+     "mod": null
+    },
+    "spread": {
+     "v": 0.73,
+     "lfo": null,
+     "mod": null
+    },
+    "drift": {
+     "v": 0,
+     "lfo": null,
+     "mod": null
+    },
+    "width": {
+     "v": 600,
+     "lfo": null,
+     "mod": null
+    },
+    "seed": {
+     "v": 1,
+     "lfo": null,
+     "mod": null
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": 28,
+   "to": 47,
+   "port": 0
+  },
+  {
+   "from": 47,
+   "to": 46,
+   "port": 0
+  },
+  {
+   "from": 28,
+   "to": 48,
+   "port": 0
+  },
+  {
+   "from": 48,
+   "to": 46,
+   "port": 1
+  },
+  {
+   "from": 46,
+   "to": 51,
+   "port": 0
+  },
+  {
+   "from": 51,
+   "to": 49,
+   "port": 1
+  },
+  {
+   "from": 28,
+   "to": 49,
+   "port": 0
+  },
+  {
+   "from": 28,
+   "to": 53,
+   "port": 0
+  },
+  {
+   "from": 53,
+   "to": 54,
+   "port": 0
+  },
+  {
+   "from": 49,
+   "to": 55,
+   "port": 0
+  },
+  {
+   "from": 54,
+   "to": 56,
+   "port": 0
+  },
+  {
+   "from": 56,
+   "to": 57,
+   "port": 0
+  },
+  {
+   "from": 57,
+   "to": 55,
+   "port": 1
+  },
+  {
+   "from": 58,
+   "to": 57,
+   "port": 1
+  },
+  {
+   "from": 55,
+   "to": 6,
+   "port": 0
+  }
+ ]
+}
